@@ -6,12 +6,13 @@ import {
   Filler,
   Legend,
   LinearScale,
+  LineController,
   LineElement,
   PointElement,
   Tooltip,
 } from "chart.js";
 
-ChartJS.register(ArcElement, BarElement, CategoryScale, Filler, Legend, LinearScale, LineElement, PointElement, Tooltip);
+ChartJS.register(ArcElement, BarElement, CategoryScale, Filler, Legend, LinearScale, LineController, LineElement, PointElement, Tooltip);
 
 ChartJS.defaults.font.family = "Inter, system-ui, -apple-system, 'Segoe UI', sans-serif";
 ChartJS.defaults.font.size = 12;
